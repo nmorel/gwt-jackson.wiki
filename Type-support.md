@@ -5,3 +5,5 @@ Supported types are :
 * Iterable and Collection supported by GWT (e.g. List, LinkedHashSet...)
 * Map : key's support is currently limited to value types (e.g. Integer or String)
 * Any POJO containing mix of supported types
+
+Inheritance and Generics are also supported.
