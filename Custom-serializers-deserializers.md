@@ -4,4 +4,4 @@ Then register your class in your *.gwt.xml file with the property `gwtjackson.co
 <extend-configuration-property name="gwtjackson.configuration.extension" value="com.MyConfiguration" />
 ```
 
-For an example, you can look at the class `com.github.nmorel.gwtjackson.rebind.DefaultConfiguration` which it's used internally to register all the default serializers and deserializers.
+For an example, you can look at the class `com.github.nmorel.gwtjackson.rebind.DefaultConfiguration` which is used internally to register all the default serializers and deserializers.
