@@ -1,0 +1,1 @@
+To use your own serializer or deserializer, create a class that extends `AbstractConfiguration` and define your serializer/deserializer inside the `configure()` method. The class doesn't have to be in your GWT module,  it must be in the classpath of the GWT compiler to be found by the generator.
