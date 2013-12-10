@@ -22,4 +22,25 @@ For an example, you can look at the class `com.github.nmorel.gwtjackson.rebind.D
 
 Since the serializer/deserializer are supposed to be stateless, the generator first looks at public static method with a corresponding return type. If it can't find one, it will look for a public constructor.
 
+```java
+public class StringJsonSerializer extends JsonSerializer<String> {
+
+    private static final StringJsonSerializer INSTANCE = new StringJsonSerializer();
+
+    /**
+     * @return an instance of {@link StringJsonSerializer}
+     */
+    public static StringJsonSerializer getInstance() {
+        return INSTANCE;
+    }
+
+    private StringJsonSerializer() { }
+
+    @Override
+    public void doSerialize( JsonWriter writer, @Nonnull String value, JsonSerializationContext ctx ) throws IOException {
+        writer.value( value );
+    }
+}
+```
+
 In the case of the type being a generic like `java.util.List`, the generator looks for a static method or a constructor having the same amount of parameters and with all the parameters extending `com.github.nmorel.gwtjackson.client.JsonSerializer`, `com.github.nmorel.gwtjackson.client.JsonDeserializer`, `com.github.nmorel.gwtjackson.client.ser.map.key.KeySerializer` or `com.github.nmorel.gwtjackson.client.deser.map.key.KeyDeserializer`. You can look at `com.github.nmorel.gwtjackson.client.ser.IterableJsonSerializer` or `com.github.nmorel.gwtjackson.client.deser.map.MapJsonDeserializer` for an example. 
