@@ -2,4 +2,4 @@ gwt-jackson is a [GWT](http://www.gwtproject.org/) JSON serializer/deserializer 
 
 * [[Type support]]
 * [[Jackson Annotations support]]
-* [[Custom serializers/deserializers]]
+* [[Custom serializers and deserializers]]
