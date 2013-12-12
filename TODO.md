@@ -14,3 +14,10 @@ Annotations plus ou moins liées, il faut être capable de serializer/deserializ
 Trouver un moyen de fournir les attributs aux différents serializers. 
 Pas de support pour la locale, pas de moyen simple de la changer.
 Pour la timezone, on a les infos dans TimeZoneConstants mais c'est galère à récupérer. Il faudrait charger les constantes à la compilation et au lieu de fournir le string contenant 'Europe/Paris', on donnerait la constante TimezoneConstants dont le champ id vaut 'Europe/Paris'.
+**Attention, il est possible d'ajouter l'annotation sur un type. Ce qui par exemple que toutes les dates du bean doivent utiliser le pattern défini sur letype (sauf si l'annotation est présent aussi sur la propriété)**
+
+### JsonGetter/JsonSetter
+Pas urgent. On peut utiliser JsonProperty à la place.
+
+
+
