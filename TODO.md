@@ -1,3 +1,5 @@
+En général, voir si on parse bien les annotations présentes sur les paramètres des @JsonCreator, comme @JsonIdentityInfo. 
+
 ### JsonFilter
 Comme la valeur de cette annotation est juste un id de type String, on peut ajouter une interface spécifique avec une méthode serialize donnant le JsonWriter, le JsonSerializationContext, le bean, le nom de la propriété et le BeanPropertySerializer.
 
@@ -14,10 +16,19 @@ Annotations plus ou moins liées, il faut être capable de serializer/deserializ
 Trouver un moyen de fournir les attributs aux différents serializers. 
 Pas de support pour la locale, pas de moyen simple de la changer.
 Pour la timezone, on a les infos dans TimeZoneConstants mais c'est galère à récupérer. Il faudrait charger les constantes à la compilation et au lieu de fournir le string contenant 'Europe/Paris', on donnerait la constante TimezoneConstants dont le champ id vaut 'Europe/Paris'.
+
 **Attention, il est possible d'ajouter l'annotation sur un type. Ce qui par exemple que toutes les dates du bean doivent utiliser le pattern défini sur letype (sauf si l'annotation est présent aussi sur la propriété)**
 
 ### JsonGetter/JsonSetter
 Pas urgent. On peut utiliser JsonProperty à la place.
+
+### JsonIgnore
+Oublier de le gérer sur les constructeurs. Et voir aussi si on gère les cas tordus comme un JsonIgnore sur un getter et un JsonProperty sur le setter.
+
+### JsonIgnoreProperties
+Comme pour le format, trouver un moyen de fournir la liste définie sur une propriété au serializer.
+Comme décrit dans la javadoc, il s'agit d'une union donc pas d'override pour ne pas ignore une propriété.
+Et on peut la positionner sur un constructeur, j'imagine que c'est pour la délégation et ainsi ne pas mettre dans la map les propriétés ignorées.
 
 
 
