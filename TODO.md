@@ -30,5 +30,14 @@ Comme pour le format, trouver un moyen de fournir la liste définie sur une prop
 Comme décrit dans la javadoc, il s'agit d'une union donc pas d'override pour ne pas ignore une propriété.
 Et on peut la positionner sur un constructeur, j'imagine que c'est pour la délégation et ainsi ne pas mettre dans la map les propriétés ignorées.
 
+### JsonInclude
+Trouver un moyen de dire au serializer fils de ne pas créer de nouvel objet mais d'écrire les propriétés directement.
 
+### JsonUnwrapped
+Doit être faisable. En théorie, on pourrait récupérer le BeanJsonMapperInfo correspondant au type à unwrapper et utiliser la map de properties. 
 
+### JsonValue
+Il faudra probablement créer une sorte de délégation avec un serializer qui prend le bean en entrée et utilise un unique serializer pour serializer le résultat du getter annoté avec JsonValue.
+
+### JsonView
+Il va falloir trouver un exemple car c'est un peu flou avec juste la javadoc.
