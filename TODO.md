@@ -25,11 +25,6 @@ Pas urgent. On peut utiliser JsonProperty à la place.
 ### JsonIgnore
 Oublier de le gérer sur les constructeurs. Et voir aussi si on gère les cas tordus comme un JsonIgnore sur un getter et un JsonProperty sur le setter.
 
-### JsonIgnoreProperties
-Comme pour le format, trouver un moyen de fournir la liste définie sur une propriété au serializer.
-Comme décrit dans la javadoc, il s'agit d'une union donc pas d'override pour ne pas ignore une propriété.
-Et on peut la positionner sur un constructeur, j'imagine que c'est pour la délégation et ainsi ne pas mettre dans la map les propriétés ignorées.
-
 ### JsonInclude
 Trouver un moyen de dire au serializer fils de ne pas créer de nouvel objet mais d'écrire les propriétés directement.
 
