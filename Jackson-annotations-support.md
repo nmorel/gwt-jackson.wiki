@@ -13,3 +13,4 @@ Here is the list of Jackson annotations currently supported :
 * [@JsonValue](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonValue.html)
 * [@JsonAnyGetter](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonAnyGetter.html) and [@JsonAnySetter](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonAnySetter.html)
 * _[@JsonUnwrapped](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonUnwrapped.html)_ : only supported on serialization
+* [@JsonInclude](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonInclude.html)
