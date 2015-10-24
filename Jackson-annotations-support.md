@@ -14,3 +14,6 @@ Here is the list of Jackson annotations currently supported :
 * [@JsonAnyGetter](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonAnyGetter.html) and [@JsonAnySetter](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonAnySetter.html)
 * _[@JsonUnwrapped](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonUnwrapped.html)_ : only supported on serialization
 * [@JsonInclude](http://fasterxml.github.io/jackson-annotations/javadoc/2.2.0/com/fasterxml/jackson/annotation/JsonInclude.html)
+
+Some annotations of Jackson databind are also supported. To use them, add the dependency to your classpath since it is not included by default.
+* _[JsonDeserialize](http://fasterxml.github.io/jackson-databind/javadoc/2.2.0/com/fasterxml/jackson/databind/annotation/JsonDeserialize.html)_ : as, keyAs and contentAs are supported on properties (not class or constructor parameter)
