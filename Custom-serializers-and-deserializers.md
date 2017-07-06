@@ -75,6 +75,22 @@ private OptionalJsonSerializer( JsonSerializer<T> serializer ) {
 }
 ```
 
+For generic Object serialization and deserialization additional parameters need to be provided. For example the full specified class name of the generic object has to be stored. 
+
+```java
+@JsonTypeInfo(use=Id.CLASS, include=As.PROPERTY, property="class")
+public Object object;
+```
+Additionally a list of classes that are eligible for generic serialization/deserialization have to be whitelisted in the confuration:
+
+```java
+@Override
+protected void configure() {
+    whitelist("com.package.EligibleClass");
+    whitelist("com.package.wildcard.*");//wildcard matching works too
+}
+```
+
 ## Register the custom (de)serializer
 To register your (de)serializer, create a class that extends `com.github.nmorel.gwtjackson.client.AbstractConfiguration`.
 Then register your class in your *.gwt.xml file with the property `gwtjackson.configuration.extension` :
